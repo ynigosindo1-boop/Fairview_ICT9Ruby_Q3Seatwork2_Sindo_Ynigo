@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q3 Seatwork 2</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+    
+    </style>
+    
+</head>
+<body>
+
+     <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+  <div class="container-fluid">
+
+    <a class="navbar-brand" href="">Locator of a product</a>
+
+  </div>
+</nav>
+
+<body class="text-center">
+
+    <div class ="container bg-warning"  id="brands" style="width: 800px;"> 
+    <h1>Want a waterbottle?</h1>
+
+    <form action="#">
+        <label for="digit1">Look for one within your budget right now!</label>
+        <input type="number" id="digit1" class="form-control" placeholder="Enter budget..." required>
+    </form>
+
+    <button type="button" class="btn btn-success" onclick="" style="width: 80px;">Find</button>
+    <button type="button" class="btn btn-success" onclick="window.location.reload()">Refresh</button>
+
+    </div>
+    <script>
+
+           function compute(){
+            var digit1 = document.getElementById('digit1').value;
+            var digit2 = document.getElementById('digit2').value;
+            var sum = Number(digit1) * Number(digit2);
+            var compare = Number(digit1) === sum;
+            
+           function showBrand(){
+
+            
+           } 
+        
+
+            alert("The sum is: " + sum + "\n" + "Is the number equal type and value to its sum?" + compare); //concatenation
+
+            
+        }
+    </script>
+
+    <div class="row">
+
+    <div class="col-lg">
+    <br><b style="border: 5px solid green;">Aquaflask</b>
+    <br><br><b style="border: 5px solid yellow;">Thermoflask</b>  
+    <br><br><b style="border: 5px solid green;">Hydroflask</b>  
+    </div>
+
+    <div class="col-lg">
+    <br><b style="border: 5px solid yellow;">SM Malls</b>
+    <br><br><b style="border: 5px solid green;">Ayala malls</b>  
+    <br><br><b style="border: 5px solid yellow;">Greenhills</b>  
+    </div>
+
+    </div>
+</body>
+</body>
+</html>
